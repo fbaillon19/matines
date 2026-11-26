@@ -1,0 +1,102 @@
+# matines — ce qui n'entre jamais dans le dépôt.
+# Repris de mamoon le 2026-11-26. Où vivent les binaires : le dossier
+# `Projets-Frederic/Matines` du Google Drive — contexte/METHODE.md §2.
+
+# ==========================================
+# Secrets et configuration locale
+# ==========================================
+*.secrets
+.env
+.claude/settings.local.json
+
+# ==========================================
+# Système, éditeurs
+# ==========================================
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+*.bak
+*.old
+*~
+.obsidian/
+__pycache__/
+*.pyc
+
+# ==========================================
+# BINAIRES — hors du dépôt, au Drive
+# contexte/METHODE.md §2
+# ==========================================
+# Images matricielles
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.webp
+*.ico
+*.psd
+*.xcf
+# SVG produits par un outil graphique : différences illisibles
+*.svg
+# Documents
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+*.odt
+*.ods
+# CAO, 3D, fabrication
+*.stl
+*.step
+*.stp
+*.3mf
+*.f3d
+*.f3z
+*.dwg
+*.dxf
+*.sch
+*.brd
+*.gbr
+*.gbrjob
+*.drl
+# Archives
+*.zip
+*.7z
+*.tar.gz
+*.rar
+# Média
+*.mp4
+*.mov
+*.mp3
+*.wav
+# Pointeurs Google Drive — les supprimer supprime le document en ligne
+*.gdoc
+*.gsheet
+*.gslides
+*.gdraw
+
+# ==========================================
+# KiCad — les sources (.kicad_pro, .kicad_sch, .kicad_pcb) sont suivies ;
+# ce qui suit est du bruit propre à chaque poste.
+# ==========================================
+*-backups/
+_autosave-*
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-bak
+fp-info-cache
+*.lck
+~*.lck
+
+# ==========================================
+# PlatformIO — programme/
+# ==========================================
+.pio/
+.vscode/
+
