@@ -8,7 +8,7 @@
 > Tenu par Cowork, mis à jour dans le commit qui introduit ou précise un terme —
 > [METHODE.md](METHODE.md) §8.
 >
-> **Mis à jour le : 2026-11-26** (création)
+> **Mis à jour le : 2026-11-26** (la forme et les gestes)
 
 ---
 
@@ -32,6 +32,20 @@
 | **arrêter** | faire taire la sonnerie en cours | « éteindre », qui laisse croire qu'on coupe l'objet |
 | **repousser** | faire taire la sonnerie pour qu'elle reprenne un peu plus tard | « snooze » |
 | **un geste** | une action de la destinataire sur le réveil, sans notice ni appareil | « un réglage », qui suppose un menu |
+
+## La forme
+
+| Terme | Sens | Ne pas dire |
+|---|---|---|
+| **le campanile** | la forme du réveil : un petit clocher — [INTENTION](INTENTION.md) §1 | « la tour », « le clocher » pour l'objet entier |
+| **la lanterne** | la partie haute du campanile, qui s'éclaire et abrite la cloche | « la lampe » |
+| **l'aube** | la part lumineuse de la sonnerie : la lanterne qui s'éclaire avant l'heure du réveil | « la veilleuse », « le lever de soleil » |
+| **la cloche** | la part sonore de la sonnerie : un timbre réel, frappé | « le buzzer », « le bip » |
+| **la corde** | ce qu'on tire pour arrêter | « le cordon » |
+| **le toit** | ce qu'on tape pour repousser | « le bouton du haut » |
+| **le bouton rotatif** | ce qu'on tourne et qu'on presse pour régler l'heure du réveil ; `encoder` dans le code | « la molette », « l'encodeur » |
+| **le levier** | ce qu'on bascule pour armer ou désarmer | « l'interrupteur » |
+| **la façade** | la face qui montre l'heure au toucher | « l'écran » |
 
 ## Le travail
 

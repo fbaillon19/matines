@@ -6,8 +6,8 @@
 > mais contraire à l'intention est une mauvaise décision.
 >
 > Rédigé le 2026-11-26, à la création du dépôt, à partir de ce que l'auteur a
-> dit du projet. **Ébauche** : ce qui est marqué *à trancher* attend l'auteur,
-> et se tranche en premier — [REPRISE](REPRISE.md).
+> dit du projet. Ses points ouverts ont été tranchés par l'auteur le même jour —
+> [journal](DECISIONS.md), 2026-11-26.
 
 ---
 
@@ -28,12 +28,20 @@ euros ; ce qui le menace est d'être moins fiable que lui.
 **Un réveil matin, fait par l'auteur pour sa femme.** Un seul exemplaire. Il
 vit chez l'auteur : il peut être repris, réparé, amélioré.
 
+Il doit être prêt pour Noël 2026, et il ne fait rien d'autre que réveiller.
+
 ## 1. Un bel objet, original
 
 Ce qui le distingue d'un réveil du commerce, c'est sa forme et sa matière, ou
 une idée qu'on ne trouve pas en magasin. Il a sa place dans une chambre, et il
-fait plaisir à voir. *À trancher* : ce qui le rend original — la forme, la
-façon d'afficher l'heure, la façon de réveiller, la façon de l'arrêter.
+fait plaisir à voir.
+
+**C'est un campanile lanterne** : un petit clocher, dont la lanterne — la
+chambre des cloches — s'éclaire à l'aube, et dont la cloche est une vraie
+cloche, frappée. Le nom du projet en vient : la cloche sonne matines.
+
+**Il réveille par l'aube, puis par la cloche.** La lanterne s'éclaire
+lentement avant l'heure du réveil ; la cloche sonne à l'heure du réveil.
 
 ## 2. Simple et ergonomique
 
@@ -49,8 +57,21 @@ courant, heure perdue, réglage ambigu — est le premier risque à traiter, et 
 **Il ne gêne pas la nuit** : ni lumière qui empêche de dormir, ni bruit en
 dehors de la sonnerie.
 
-*À trancher* : l'alimentation (secteur, pile, les deux), ce qu'il affiche, et
-ce qu'il fait d'autre qu'un réveil, s'il fait quelque chose.
+**Les gestes** — chacun le sien, pour qu'on ne les confonde pas dans le noir :
+
+| Geste | Comment |
+|---|---|
+| Arrêter | tirer la corde de la cloche ; l'aube et la cloche se taisent |
+| Repousser | taper sur le toit |
+| Régler l'heure du réveil | tourner le bouton rotatif, appuyer pour valider |
+| Armer, désarmer | basculer le levier, dont la position se sent au doigt |
+
+**Ce qu'il affiche** : rien, la nuit. Quand on touche la façade, l'heure et
+l'état armé apparaissent quelques secondes, à travers la matière. Une heure
+perdue fait luire faiblement la lanterne : l'état douteux se voit.
+
+**Il s'alimente sur le secteur, avec un accu de secours** qui garde l'heure et
+le laisse sonner pendant une coupure.
 
 ## 3. Fait de ce que l'auteur a déjà
 
@@ -86,5 +107,8 @@ et on dit pourquoi. Les pièces de structure sont imprimées.
 
 **La vente**, et tout ce qu'elle imposerait.
 
-*À trancher* : le réseau. Un réveil qui se met à l'heure tout seul est commode ;
-un réveil qui dépend d'un réseau peut se taire le jour où il manque.
+**Le réseau.** Un réveil qui dépend d'un réseau peut se taire le jour où il
+manque ; celui-ci garde l'heure seul.
+
+**Toute autre fonction**, pour Noël. Une idée en plus pourra venir ensuite,
+puisqu'il vit chez l'auteur.

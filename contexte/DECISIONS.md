@@ -25,6 +25,20 @@
 
 ---
 
+## 2026-11-26 — Le campanile lanterne
+
+**Contexte** — L'intention laissait ouverts la forme, la façon de réveiller,
+les gestes, l'affichage, l'alimentation, le réseau et les autres fonctions. Le
+réveil doit être prêt pour Noël, à temps partiel.
+**Choix** — Tranché par l'auteur, une question à la fois : le campanile
+lanterne et ce qui en découle — [INTENTION](INTENTION.md) §1, §2, Hors
+périmètre.
+**Raison** — Le nom du projet donnait l'idée d'une cloche ; un geste par
+fonction, et un état armé qui se sent au doigt, pour ne rien rater dans le
+noir ; l'accu de secours et l'absence de réseau, pour qu'il sonne coupure
+comprise et ne dépende de rien ; rien d'autre, pour tenir Noël.
+**Statut** — Actif
+
 ## 2026-11-26 — D'abord le stock
 
 **Contexte** — Un réveil du commerce coûte peu ; l'intérêt de celui-ci tient à
