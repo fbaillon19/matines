@@ -28,7 +28,8 @@ euros ; ce qui le menace est d'être moins fiable que lui.
 **Un réveil matin, fait par l'auteur pour sa femme.** Un seul exemplaire. Il
 vit chez l'auteur : il peut être repris, réparé, amélioré.
 
-Il doit être prêt pour Noël 2026, et il ne fait rien d'autre que réveiller.
+Il doit être prêt pour Noël 2026. Il réveille, et il dit la température de la
+pièce ; il ne fait rien d'autre.
 
 ## 1. Un bel objet, original
 
@@ -36,12 +37,15 @@ Ce qui le distingue d'un réveil du commerce, c'est sa forme et sa matière, ou
 une idée qu'on ne trouve pas en magasin. Il a sa place dans une chambre, et il
 fait plaisir à voir.
 
-**C'est un campanile lanterne** : un petit clocher, dont la lanterne — la
-chambre des cloches — s'éclaire à l'aube, et dont la cloche est une vraie
-cloche, frappée. Le nom du projet en vient : la cloche sonne matines.
+**Ce sont deux carillons de porte, dos à dos** : deux supports en C, en bois,
+d'où pend une boule au-dessus d'une cloche en laiton, adossés à un bloc central
+qui abrite l'électronique. Rien ne pousse la boule comme le fait une porte :
+une force cachée la met en mouvement, et elle frappe la cloche. Le nom du projet
+en vient : les cloches sonnent matines.
 
-**Il réveille par l'aube, puis par la cloche.** La lanterne s'éclaire
-lentement avant l'heure du réveil ; la cloche sonne à l'heure du réveil.
+**Il réveille par l'aube, puis par les cloches.** Le bloc et l'intérieur des
+cloches s'éclairent lentement avant l'heure du réveil ; les cloches sonnent à
+l'heure du réveil.
 
 ## 2. Simple et ergonomique
 
@@ -61,14 +65,15 @@ dehors de la sonnerie.
 
 | Geste | Comment |
 |---|---|
-| Arrêter | tirer la corde de la cloche ; l'aube et la cloche se taisent |
-| Repousser | taper sur le toit |
+| Arrêter | poser la main sur une cloche ; l'aube et les cloches se taisent |
+| Repousser | taper sur le dessus du bloc |
 | Régler l'heure du réveil | tourner le bouton rotatif, appuyer pour valider |
 | Armer, désarmer | basculer le levier, dont la position se sent au doigt |
 
 **Ce qu'il affiche** : rien, la nuit. Quand on touche la façade, l'heure et
-l'état armé apparaissent quelques secondes, à travers la matière. Une heure
-perdue fait luire faiblement la lanterne : l'état douteux se voit.
+l'état armé apparaissent quelques secondes, à travers la matière, et leur
+couleur dit la température de la pièce. Une heure perdue fait luire faiblement
+le bloc : l'état douteux se voit.
 
 **Il s'alimente sur le secteur, avec un accu de secours** qui garde l'heure et
 le laisse sonner pendant une coupure.
@@ -110,5 +115,5 @@ et on dit pourquoi. Les pièces de structure sont imprimées.
 **Le réseau.** Un réveil qui dépend d'un réseau peut se taire le jour où il
 manque ; celui-ci garde l'heure seul.
 
-**Toute autre fonction**, pour Noël. Une idée en plus pourra venir ensuite,
+**Toute autre fonction** que réveiller et dire la température, pour Noël. Une idée en plus pourra venir ensuite,
 puisqu'il vit chez l'auteur.

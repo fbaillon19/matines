@@ -2,7 +2,7 @@
 
 > Où en est le projet, et par quoi reprendre.
 >
-> **Vérifié le : 2026-11-26**
+> **Vérifié le : 2026-11-27**
 
 ---
 
@@ -10,14 +10,16 @@
 
 Le dépôt a été créé avec la méthode reprise de mamoon — [journal](DECISIONS.md),
 2026-11-26. L'[intention](INTENTION.md) est complète : le réveil est un
-campanile lanterne, à livrer pour Noël 2026. Le [stock](STOCK.md) n'est pas
+fait de deux carillons de porte dos à dos, à livrer pour Noël 2026. Les
+carillons arrivent le 1er décembre. Le [stock](STOCK.md) n'est pas
 relevé. Aucun ADR, aucun brief.
 
 ## Par quoi reprendre
 
-1. **Croquis du campanile**, d'ici le 30 novembre : proportions, place de la
-   cloche, de la corde, du levier et du bouton rotatif.
-2. **Relever le stock**, pour les seules pièces que le campanile demande :
+1. **Premiers essais au banc, le 1er décembre** : le son des cloches seules,
+   assez fort ou non pour réveiller ; puis une bobine et un aimant, pour mettre
+   la boule en mouvement.
+2. **Relever le stock**, pour les seules pièces que le réveil demande :
    l'auteur remplit [STOCK.md](STOCK.md), photos au Drive. Ce qui manque se
    commande au plus tard le 5 décembre.
 3. **ADR-0001, le contenu du réveil** : les pièces qui réalisent l'intention,

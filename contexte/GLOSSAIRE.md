@@ -8,7 +8,7 @@
 > Tenu par Cowork, mis à jour dans le commit qui introduit ou précise un terme —
 > [METHODE.md](METHODE.md) §8.
 >
-> **Mis à jour le : 2026-11-26** (la forme et les gestes)
+> **Mis à jour le : 2026-11-27** (les deux carillons)
 
 ---
 
@@ -37,15 +37,15 @@
 
 | Terme | Sens | Ne pas dire |
 |---|---|---|
-| **le campanile** | la forme du réveil : un petit clocher — [INTENTION](INTENTION.md) §1 | « la tour », « le clocher » pour l'objet entier |
-| **la lanterne** | la partie haute du campanile, qui s'éclaire et abrite la cloche | « la lampe » |
-| **l'aube** | la part lumineuse de la sonnerie : la lanterne qui s'éclaire avant l'heure du réveil | « la veilleuse », « le lever de soleil » |
-| **la cloche** | la part sonore de la sonnerie : un timbre réel, frappé | « le buzzer », « le bip » |
-| **la corde** | ce qu'on tire pour arrêter | « le cordon » |
-| **le toit** | ce qu'on tape pour repousser | « le bouton du haut » |
+| **un carillon** | un support en C, sa cloche et sa boule — [INTENTION](INTENTION.md) §1 | « une sonnette » |
+| **la cloche** | le bol en laiton d'un carillon ; on y pose la main pour arrêter | « le bol », « le buzzer » |
+| **la boule** | ce qui pend au-dessus de la cloche et la frappe | « le battant » |
+| **le bloc** | la partie centrale, entre les deux carillons, qui abrite l'électronique | « le boîtier » |
+| **le dessus du bloc** | ce qu'on tape pour repousser | « le toit », « le bouton du haut » |
+| **l'aube** | la part lumineuse de la sonnerie : le bloc et les cloches qui s'éclairent avant l'heure du réveil | « la veilleuse », « le lever de soleil » |
 | **le bouton rotatif** | ce qu'on tourne et qu'on presse pour régler l'heure du réveil ; `encoder` dans le code | « la molette », « l'encodeur » |
 | **le levier** | ce qu'on bascule pour armer ou désarmer | « l'interrupteur » |
-| **la façade** | la face qui montre l'heure au toucher | « l'écran » |
+| **la façade** | la face du bloc qui montre l'heure au toucher | « l'écran » |
 
 ## Le travail
 

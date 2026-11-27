@@ -25,6 +25,20 @@
 
 ---
 
+## 2026-11-27 — Deux carillons dos à dos
+
+**Contexte** — Les premières silhouettes du campanile faisaient trop objet de
+maquette, au jugement de l'auteur.
+**Choix** — Tranché par l'auteur : deux carillons de porte dos à dos autour d'un
+bloc central ; on arrête en posant la main sur une cloche, on repousse en tapant
+sur le dessus du bloc ; la couleur de l'heure dit la température de la pièce —
+[INTENTION](INTENTION.md) §1, §2, Hors périmètre. Remplace en partie
+2026-11-26, Le campanile lanterne ; le reste de cette entrée tient.
+**Raison** — Un objet plus simple et plus beau ; le son doux du laiton ; un
+geste naturel, puisqu'on fait taire une cloche en la touchant. La température,
+voulue par l'auteur, ne coûte qu'un capteur et passe par la couleur.
+**Statut** — Actif
+
 ## 2026-11-26 — Le campanile lanterne
 
 **Contexte** — L'intention laissait ouverts la forme, la façon de réveiller,
@@ -37,7 +51,8 @@ périmètre.
 fonction, et un état armé qui se sent au doigt, pour ne rien rater dans le
 noir ; l'accu de secours et l'absence de réseau, pour qu'il sonne coupure
 comprise et ne dépende de rien ; rien d'autre, pour tenir Noël.
-**Statut** — Actif
+**Statut** — Remplacée par 2026-11-27, Deux carillons dos à dos, pour la forme,
+l'arrêt, le repos et les autres fonctions
 
 ## 2026-11-26 — D'abord le stock
 
