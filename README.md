@@ -25,6 +25,8 @@ matines/
 │   ├── briefs/       lots de travail
 │   └── gabarits/     gabarits d'ADR, de brief et de retour
 ├── retours/          retours d'exécution des briefs
+├── banc/             les essais au banc, hors du réveil
+│   └── impulsion/    faire tinter une cloche par électroaimant
 ├── tools/            la barrière de cohérence
 └── .github/          intégration continue
 ```
